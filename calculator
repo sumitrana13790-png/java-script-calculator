@@ -1,0 +1,18 @@
+let num=prompt("Enter the number:")
+let num1=prompt("Enter the number:")
+function add(a,b){
+    console.log("addition is=" +(a+b))
+}
+function sub(a,b){
+    console.log("subtract is="+(a-b))
+}
+function multiple(a,b){
+    console.log("multiplication is="+(a*b))
+}
+function division(a,b){
+    console.log("division is="+(a/b))
+}
+add(num,num1)
+sub(num,num1)
+multiple(num,num1)
+division(num,num1)
